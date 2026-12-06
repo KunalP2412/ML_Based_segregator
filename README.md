@@ -1,6 +1,5 @@
 # Signal Desk: classifying arXiv papers and testing them on a year they were not trained on
 
-Epoch Zero NLP Bootcamp capstone (advanced track).
 
 Signal Desk reads the title and abstract of a research paper and sorts it into one of five arXiv subject areas. It compares a classical baseline, a BiLSTM and a fine-tuned DistilBERT, then stress-tests all three on papers from a different year.
 
