@@ -3,7 +3,6 @@
 
 Signal Desk reads the title and abstract of a research paper and sorts it into one of five arXiv subject areas. It compares a classical baseline, a BiLSTM and a fine-tuned DistilBERT, then stress-tests all three on papers from a different year.
 
-- Live demo: not deployed on Hugging Face Spaces, because Hugging Face now requires a paid plan to create Gradio Spaces. The Gradio app is in `app/` and runs locally (see How to run).
 - Fine-tuned model (Hugging Face Hub): https://huggingface.co/KunalP2412/signal-desk-distilbert
 
 ## What I built
